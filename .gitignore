@@ -1,0 +1,29 @@
+# Local configuration and secrets
+/config/local.php
+/config/.env
+.env
+.env.*
+!.env.example
+
+# Runtime uploads (keep empty directories in Git)
+/users/user-images/*
+!/users/user-images/.gitkeep
+!/users/user-images/.htaccess
+/users/user-cvs/*
+!/users/user-cvs/.gitkeep
+!/users/user-cvs/.htaccess
+/admin-panel/Company_Logo/company-logos/*
+!/admin-panel/Company_Logo/company-logos/.gitkeep
+
+# Local editor / operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp

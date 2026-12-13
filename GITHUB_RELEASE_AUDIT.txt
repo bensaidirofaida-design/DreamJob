@@ -1,0 +1,33 @@
+DreamJob GitHub Release Preparation
+==================================
+
+Source: user-provided projet.zip
+
+Changes made for this GitHub-ready source package:
+- Excluded the existing .git directory so old commits and previously tracked private files are not carried into a new public repository.
+- Removed editor workspace settings (.vscode) and operating-system metadata.
+- Removed personal CVs and uploaded profile images from runtime upload folders, preserving placeholders and access-control files.
+- Removed the specifically named personal photos Abbes.jpg and Mohamed.jpg from the images directory.
+- Removed the old screenshot test files; the screenshots directory is retained with .gitkeep for genuine screenshots captured by the project owner.
+- Expanded .gitignore to exclude secrets, local configuration, runtime uploads, editor files, and temporary files.
+- Added protection against executing script files in the user profile-image upload directory.
+- Updated README.md with setup instructions, features, technology stack, screenshot guidance, and accurate verification limitations.
+- Corrected admin administrator-list and create-admin pages so authentication and POST processing happen before HTML output. This avoids redirects after headers have already been sent and validates new admin credentials.
+
+Checks actually executed on this package:
+- PHP syntax: 46/46 files passed `php -l` using PHP CLI.
+- JavaScript syntax: 15/15 files passed `node --check`.
+- Include-order scan: no PHP page was found loading a layout header before config when both were present.
+- Existing Git history: excluded from release ZIP.
+
+Not verified:
+- Live Apache/MySQL runtime and PDO MySQL workflows.
+- Browser-based visual/responsive rendering.
+- End-to-end registration, login, job posting, applications, uploads, and admin CRUD.
+- Full security/penetration testing.
+
+Important for GitHub:
+- This ZIP is source-cleaned, not a proof of production readiness.
+- Create a NEW GitHub repository and upload the contents of the DreamJob folder. Do not copy the old .git directory.
+- Capture and add genuine application screenshots to screenshots/ before publishing if desired.
+- Never commit real user uploads, local credentials, .env files, or production database data.
